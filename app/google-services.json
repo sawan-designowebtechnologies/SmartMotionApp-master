@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376101377317",
+    "project_id": "smart-8cadc",
+    "storage_bucket": "smart-8cadc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376101377317:android:bd61e522f7fc6b47bb36cc",
+        "android_client_info": {
+          "package_name": "com.cc.SmartTraffic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVUCW6WbKHelu3t2QehUb4kv39db3kl_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
